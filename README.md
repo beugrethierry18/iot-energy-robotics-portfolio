@@ -11,7 +11,6 @@ Welcome to my portfolio focused on **IoT**, **energy systems**, and **robotics**
 ---
 
 ## Description
-
 [Projet de supervision industrielle en développement. Objectif : Stage en IoT/Maintenance au Danemark.]
 
 Bienvenue sur mon portfolio dédié aux projets en **IoT**, **systèmes énergétiques** et **robotique**. Ce dépôt regroupe mes expérimentations, prototypes, architectures matérielles/logicielles et retours d'expérience techniques.
